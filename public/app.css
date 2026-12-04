@@ -39,9 +39,11 @@ p { margin: 0; text-wrap: pretty; }
 .top-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; }
 .mark { width: 40px; height: 40px; flex: 0 0 auto; }
-.mark .ink { fill: var(--ink); }
-.mark .walls { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: square; }
-.t1 { fill: #12a5a5; } .t2 { fill: #d3227a; } .t3 { fill: #bad411; } .t4 { fill: #b42dbe; } .t5 { fill: #2badee; } .t6 { fill: #8550e2; }
+.mark .tile { fill: var(--ink); }
+.mark .tracers line { stroke-width: 1.8; }
+.mark .seats { fill: #e7eaec; }
+.mark .walls { fill: none; stroke: #e7eaec; stroke-width: 4; stroke-linecap: square; }
+.t1 { stroke: #12a5a5; } .t2 { stroke: #d3227a; } .t3 { stroke: #bad411; } .t4 { stroke: #b42dbe; } .t5 { stroke: #2badee; } .t6 { stroke: #8550e2; }
 .word { font-weight: 600; letter-spacing: -.02em; }
 .brand .word { font-size: 24px; }
 nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
