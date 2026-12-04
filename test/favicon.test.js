@@ -35,3 +35,8 @@ test("applyPulse swaps pulse and pad flash, refuses the root colour", { skip: !I
   assert.throws(() => applyPulse(svg, ROOT_PULSE));
   assert.throws(() => applyPulse(svg, "red"));
 });
+
+test("favicon is the animated Switchboard mark, not the lab circuit M", () => {
+  assert.match(svg, /<title>Switchboard<\/title>/);
+  assert.doesNotMatch(svg, new RegExp(ROOT_PULSE));
+});
