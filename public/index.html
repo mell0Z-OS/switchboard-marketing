@@ -3,19 +3,204 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Template App · melltron.build lab</title>
-<meta name="description" content="Template App — a melltron.build lab app.">
+<title>Switchboard · Know what your AI is doing</title>
+<meta name="description" content="Switchboard puts every bot and automation working for your business on one screen. Founding pilot for 10 Dallas–Fort Worth businesses: $600, 8 weeks.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="https://melltron.build/apple-touch-icon.png">
+<link rel="preload" href="/fonts/instrument-sans-600.efb77091.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/app.css">
-<script src="/app.js" defer></script>
 </head>
 <body>
-<header><a href="https://melltron.build/lab/">melltron.build / lab</a></header>
-<main>
-<h1>Template App</h1>
-<p>Lab app scaffold. Replace this page.</p>
-<p>API: <code id="ping">…</code></p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="/" aria-label="Switchboard home">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect class="t1" x="0.5" y="15.4" width="15.5" height="1.2"/><rect class="t2" x="0.5" y="23.4" width="15.5" height="1.2"/><rect class="t3" x="0.5" y="31.4" width="15.5" height="1.2"/><rect class="t4" x="32" y="15.4" width="15.5" height="1.2"/><rect class="t5" x="32" y="23.4" width="15.5" height="1.2"/><rect class="t6" x="32" y="31.4" width="15.5" height="1.2"/><g class="ink"><rect x="21" y="12" width="6" height="24" rx="1.5"/><rect x="14" y="14" width="4" height="4" rx="1"/><rect x="14" y="22" width="4" height="4" rx="1"/><rect x="14" y="30" width="4" height="4" rx="1"/><rect x="30" y="14" width="4" height="4" rx="1"/><rect x="30" y="22" width="4" height="4" rx="1"/><rect x="30" y="30" width="4" height="4" rx="1"/></g><path class="walls" d="M18 41H7V7h34v34H30"/></svg>
+      <span class="word">switchboard</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#pilot">Pilot</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="mailto:switchboard@melltron.cloud?subject=Founding%20pilot%20seat">Claim a seat</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="label accent">For local small business · Dallas–Fort Worth</p>
+      <h1>Know what your AI is doing.</h1>
+      <p class="lead">Switchboard puts every bot, assistant and automation working for your business on one screen, then points them at two numbers: <strong>more customers next week</strong>, and <strong>fewer sales slipping through the cracks last week</strong>.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:switchboard@melltron.cloud?subject=Founding%20pilot%20seat">Claim a founding seat</a>
+        <a class="btn btn-secondary" href="#dashboard">See the dashboard</a>
+      </div>
+    </div>
+    <aside class="offer" aria-label="Founding pilot">
+      <p class="label accent">Founding pilot</p>
+      <p class="price">$600</p>
+      <p>one time · 8 weeks</p>
+      <ul class="seats" aria-label="10 founding seats">
+        <li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li>
+      </ul>
+      <p class="small">Only 10 businesses in this first round. What you tell us each week shapes what Switchboard becomes.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <p class="label">The problem</p>
+      <h2>AI tools pile up one at a time.</h2>
+      <p>A chatbot here, an auto-reply there, a scheduling assistant someone signed up for. Nobody sees all of them at once, so nobody can say which ones bring in customers and which ones just run.</p>
+    </div>
+    <div>
+      <p class="label">What changes</p>
+      <h2>One screen. Two numbers.</h2>
+      <p>Every agent on your network shows up with a state: working, gone quiet, or waiting on you. Anything that acts on your behalf asks first, and every action is logged with who did it and when. Each week we measure it against the only numbers that matter.</p>
+    </div>
+  </div>
+</section>
+
+<section id="dashboard" class="section">
+  <div class="wrap">
+    <p class="label">Walkthrough</p>
+    <h2>A tour of the dashboard</h2>
+    <p class="note">Example screens of the Switchboard hub. The business, machine and agent names, and every number, are made up.</p>
+
+    <ol class="steps">
+      <li class="step">
+        <div class="step-text">
+          <p class="label accent">01 · Floor</p>
+          <h3>Roll call first</h3>
+          <p>Every page opens with a count of who is present: agents online, machines gone quiet, and actions waiting for a person. Nothing that stops reporting disappears; it shows as offline until someone looks.</p>
+        </div>
+        <div class="screen" role="img" aria-label="Example Floor screen: 6 agents online, 1 machine stale, 2 approvals waiting, and a list of agents by machine.">
+          <div class="screen-bar"><span class="label">Floor · Example Bakery</span><span class="meta">updated 3s ago</span></div>
+          <div class="tiles">
+            <div class="tile"><span class="pill ok"><i class="g-disc"></i>Online</span><b>6</b><span>agents working</span></div>
+            <div class="tile"><span class="pill warn"><i class="g-half"></i>Stale</span><b>1</b><span>machine gone quiet</span></div>
+            <div class="tile"><span class="pill solid-warn">! Approval</span><b>2</b><span>waiting on you</span></div>
+          </div>
+          <div class="rows">
+            <div class="row"><span class="mono">office-pi</span><span class="pill ok"><i class="g-disc"></i>Online</span><span class="meta">inbox-bot · call-log-bot · invoice-bot</span></div>
+            <div class="row"><span class="mono">front-desk-pc</span><span class="pill warn"><i class="g-half"></i>Stale</span><span class="meta">last report 12m ago</span></div>
+            <div class="row"><span class="mono">back-office-pc</span><span class="pill ok"><i class="g-disc"></i>Online</span><span class="meta">review-bot · web-bot · repeat-bot</span></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="step-text">
+          <p class="label accent">02 · Approvals</p>
+          <h3>Nothing goes out without your OK</h3>
+          <p>When an agent wants to act for you, like replying to reviews or chasing an unpaid invoice, it proposes first. You approve, edit or decline, and the record shows who decided.</p>
+        </div>
+        <div class="screen" role="img" aria-label="Example Approvals screen with two proposals waiting: review replies and an invoice reminder.">
+          <div class="screen-bar"><span class="label">Proposals · 2 waiting</span></div>
+          <div class="proposal">
+            <span class="pill solid-warn">! Approval</span>
+            <p><b>review-bot</b> drafted replies to 3 new Google reviews</p>
+            <div class="acts"><span class="fake-btn primary">Approve</span><span class="fake-btn">Edit</span><span class="fake-btn quiet">Decline</span></div>
+          </div>
+          <div class="proposal">
+            <span class="pill solid-warn">! Approval</span>
+            <p><b>invoice-bot</b> wants to send a reminder for invoice 1042, 21 days past due</p>
+            <div class="acts"><span class="fake-btn primary">Approve</span><span class="fake-btn">Edit</span><span class="fake-btn quiet">Decline</span></div>
+          </div>
+          <p class="audit">Approved by the owner at 11:48 · inbox-bot reply to a catering inquiry</p>
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="step-text">
+          <p class="label accent">03 · Staff</p>
+          <h3>A team that watches the team</h3>
+          <p>A small set of read-only agents keep an eye on the rest: a chief of staff that writes the summary, a fleet steward that checks every machine is healthy, and a sentinel that flags anything unusual. They report; they don't act.</p>
+        </div>
+        <div class="screen" role="img" aria-label="Example Staff screen listing the chief of staff, fleet steward and sentinel roles with their latest notes.">
+          <div class="screen-bar"><span class="label">Staff · read-only</span></div>
+          <div class="staff"><span class="mono">chief-of-staff</span><span class="pill ok"><i class="g-disc"></i>Online</span><p>Wrote this week's digest draft. 2 items need a decision.</p></div>
+          <div class="staff"><span class="mono">fleet-steward</span><span class="pill ok"><i class="g-disc"></i>Online</span><p>front-desk-pc has not reported for 12 minutes. Check it is on.</p></div>
+          <div class="staff"><span class="mono">sentinel</span><span class="pill ok"><i class="g-disc"></i>Online</span><p>New device joined the network at 09:14. Flagged for review.</p></div>
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="step-text">
+          <p class="label accent">04 · Weekly digest</p>
+          <h3>"What we learned," every week</h3>
+          <p>A short written summary: what ran, what it did for your two numbers, and what changes next week. It is also the agenda for the live sessions.</p>
+        </div>
+        <div class="screen paper" role="img" aria-label="Example weekly digest page.">
+          <div class="screen-bar"><span class="label">Digest · Week 4</span><span class="meta">example</span></div>
+          <h4>What we learned</h4>
+          <p>Missed calls on Saturday mornings were the biggest leak. call-log-bot now sends a same-day text back, waiting on your approval.</p>
+          <p>repeat-bot drafted check-ins for customers who haven't ordered in 60 days. They go out once you approve them.</p>
+          <h4>Next week</h4>
+          <p>Draft replies for the two oldest unanswered catering emails. Review the website contact form, which is losing inquiries.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="pilot" class="section band">
+  <div class="wrap">
+    <p class="label">Founding pilot · 10 seats</p>
+    <h2>Eight weeks, judged on your own numbers</h2>
+    <div class="included">
+      <div class="card"><p class="label accent">01 · Local</p><h3>A 2 GB Raspberry Pi, set up at your site</h3><p>Your data is never copied, resold, or sent to outside AI services. None of it is put on the internet.</p></div>
+      <div class="card"><p class="label accent">02 · Live</p><h3>Private chat and live feed, twice a week</h3><p>A few hours each time. Ask anything, watch the agents work, change what they do.</p></div>
+      <div class="card"><p class="label accent">03 · Digest</p><h3>"What we learned," every week</h3><p>What ran, what it did for your two numbers, and what changes next week.</p></div>
+      <div class="card"><p class="label accent">04 · Built with you</p><h3>You steer the product</h3><p>What you raise in the weekly sessions goes straight into what Switchboard builds next.</p></div>
+    </div>
+
+    <h3 class="sub">How the 8 weeks run</h3>
+    <ol class="timeline">
+      <li><p class="label">Weeks 1–2 · Baseline</p><p>Install the Pi. At least two weeks of the AI learning your business: reading your inboxes and missed-call logs, matching invoices to customer account numbers, tracking when customers come back, and reviewing your website, search presence and online reviews. That sets your starting numbers.</p></li>
+      <li><p class="label">Weeks 3–7</p><p>Agents go to work. Two live sessions and a digest every week.</p></li>
+      <li><p class="label">Week 8</p><p>Compare against the baseline. Continue on a monthly plan, or stop.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="wrap narrow">
+    <p class="label">FAQ</p>
+    <h2>Questions owners ask</h2>
+    <details><summary>What do I actually get for $600?</summary><p>Eight weeks: a Raspberry Pi set up on your network, Switchboard watching the machines and agents you choose, two private live sessions a week, and a written digest every week.</p></details>
+    <details><summary>Does my data leave my business?</summary><p>No. Your data is never copied, resold, or sent to outside AI services, and none of it is put on the internet. During the baseline we read your website and public reviews from the web, the same way any customer would see them.</p></details>
+    <details><summary>What does the AI do in the first two weeks?</summary><p>It learns. It reads your inboxes and missed-call logs, matches invoices to customer accounts, tracks which customers come back, and reviews your website, search listing and reviews. Nothing goes out on your behalf during the baseline.</p></details>
+    <details><summary>Will an agent ever do something without asking?</summary><p>Anything that acts for you, such as sending a message or a reminder, is proposed first and waits for your approval. Every action is logged with who approved it and when.</p></details>
+    <details><summary>Why only 10 businesses?</summary><p>So each one gets real time in the live sessions, and so the product is shaped by a small group we can actually listen to.</p></details>
+    <details><summary>What happens after week 8?</summary><p>We compare your numbers against the baseline together. If it's working, you continue on a monthly plan. If not, you stop.</p></details>
+    <details><summary>Who owns the ideas that come out of the sessions?</summary><p>mell0Z owns 100% of the intellectual property that results from any and all input during the pilot, including feedback, ideas and requests from the weekly sessions. Your business data remains yours. Full terms are in the pilot agreement.</p></details>
+  </div>
+</section>
+
+<section class="section contact">
+  <div class="wrap contact-row">
+    <div>
+      <h2>Claim one of 10 founding seats.</h2>
+      <p>Tell us your business name and the best way to reach you.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="mailto:switchboard@melltron.cloud?subject=Founding%20pilot%20seat">switchboard@melltron.cloud</a>
+  </div>
+</section>
+
 </main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p><span class="word">switchboard</span> · powered by mell0Z · Dallas–Fort Worth</p>
+    <p class="small">mell0Z owns 100% of the intellectual property that results from any and all input during the pilot. Your business data remains yours. Full terms are in the pilot agreement.</p>
+  </div>
+</footer>
 </body>
 </html>
