@@ -40,7 +40,7 @@ Worker ──CF-Access-Client-*──▶ WAF (require headers) ──▶ Tunnel 
 **Pros:** No JWT to origin; Worker code unchanged  
 **Cons:** Secret appears in the WAF expression (visible to Cloudflare account admins); rotate token ⇒ update WAF rule and Worker secrets together
 
-**Reference lab:** `vsx-tunnel` → Pioneer (`melltron-pioneer`), Nov 2026.
+**Reference lab:** `vsx-tunnel` → Pioneer (`melltron.build-pioneer`), Nov 2026.
 
 ## Decision rule
 
