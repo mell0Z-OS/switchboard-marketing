@@ -1,6 +1,6 @@
 # switchboard-site
 
-Marketing site for Switchboard, a standard melltron.build lab app served at **switchboard.melltron.build** and listed in `melltron.build/content/lab.json`. Built from `mellonbot/melltron-lab-template`: same Worker, edge contract (security headers, strict same-origin CSP, cache policy) and tests. Deliberate exception to LAB-STANDARDS "same mark, fonts": this is the product's public face, so it uses Switchboard theming (its own mark, favicon, fonts and colours), not the melltron.build look. The repo is `switchboard-site` because `mellonbot/switchboard` is the product itself.
+Marketing site for Switchboard, a standard melltron.build lab app served at **switchboard.melltron.build** and listed in `melltron.build/content/lab.json`. Built from `mellonbot/melltron.build-lab-template`: same Worker, edge contract (security headers, strict same-origin CSP, cache policy) and tests. Deliberate exception to LAB-STANDARDS "same mark, fonts": this is the product's public face, so it uses Switchboard theming (its own mark, favicon, fonts and colours), not the melltron.build look. The repo is `switchboard-site` because `mell0Z-OS/switchboard-product` is the product itself.
 
 ## Layout
 ```
